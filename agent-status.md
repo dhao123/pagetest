@@ -1,0 +1,244 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link "page-agent 首页" [ref=e7] [cursor=pointer]:
+          - /url: /page-agent/
+          - img "PageAgent Logo" [ref=e8]
+          - generic [ref=e9]:
+            - generic [ref=e10]:
+              - text: page-agent
+              - generic [ref=e11]: v1.5.7
+            - paragraph [ref=e282]: AI AGENT IN YOUR WEBPAGE
+        - navigation "文档" [ref=e13]:
+          - link "文档" [ref=e14] [cursor=pointer]:
+            - /url: /page-agent/docs/introduction/overview
+            - img [ref=e15]
+            - text: 文档
+          - link "GitHub" [ref=e17] [cursor=pointer]:
+            - /url: https://github.com/alibaba/page-agent
+            - img [ref=e18]
+            - text: GitHub
+            - generic [ref=e20]: ★ 7.8k
+          - switch "Switch to dark mode" [ref=e21]:
+            - img [ref=e24]
+            - generic:
+              - generic:
+                - img
+              - generic:
+                - img
+          - button "切换语言" [ref=e27]:
+            - img [ref=e28]
+            - generic [ref=e30]: 中文
+            - img [ref=e31]
+    - main [ref=e33]:
+      - region "你网站里的 AI 操作员 The AI Operator Living in Your Web Page" [ref=e34]:
+        - generic [ref=e39]:
+          - generic [ref=e42]: AI Agent In Your Webpage
+          - heading "你网站里的 AI 操作员 The AI Operator Living in Your Web Page" [level=1] [ref=e43]:
+            - text: 你网站里的 AI 操作员
+            - generic [ref=e44]: The AI Operator Living in Your Web Page
+          - paragraph [ref=e45]:
+            - generic [ref=e46]: 🪄一行代码
+            - img
+            - text: ，让你的网站变身 AI 原生应用。
+            - text: 用户/答疑机器人给出文字指示，AI 帮你操作页面。
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - button "🚀 立即尝试" [ref=e52] [cursor=pointer]
+              - button "🌐 其他网页尝试" [ref=e53] [cursor=pointer]
+            - generic [ref=e55]:
+              - generic [ref=e56]:
+                - textbox "输入您想要 AI 执行的任务..." [ref=e57]: 从导航栏中进入文档页，打开"快速开始"相关的文档，帮我总结成 markdown
+                - button "执行" [active] [ref=e58]
+              - paragraph [ref=e59]:
+                - text: 使用免费测试 LLM API，点击执行即表示您同意
+                - link "使用条款" [ref=e60] [cursor=pointer]:
+                  - /url: https://github.com/alibaba/page-agent/blob/main/docs/terms-and-privacy.md#2-testing-api-and-demo-disclaimer--terms-of-use
+          - list [ref=e61]:
+            - listitem [ref=e62]: 纯前端方案
+            - listitem [ref=e64]: 支持私有模型
+            - listitem [ref=e66]: 无痛脱敏
+            - listitem [ref=e68]: MIT 开源
+      - region [ref=e70]:
+        - generic [ref=e72]:
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - generic [ref=e79]:
+                - generic [ref=e80]:
+                  - generic [ref=e81]: pip install browser-use playwright
+                  - img
+                - generic [ref=e82]:
+                  - generic [ref=e83]: docker run -p 3000:3000 playwright-mcp
+                  - img
+                - generic [ref=e84]:
+                  - generic [ref=e85]: const browser = await chromium.launch()
+                  - img
+              - generic [ref=e86]:
+                - generic [ref=e87]: ✓
+                - text: <script src="page-agent.js"></script>
+            - generic [ref=e88]:
+              - generic [ref=e89]:
+                - img [ref=e90]
+                - heading "零基建集成" [level=3] [ref=e93]
+              - paragraph [ref=e94]: 无需 Python、无头浏览器、服务端部署。一行 script 标签搞定。
+          - generic [ref=e99]:
+            - img [ref=e103]
+            - generic [ref=e105]:
+              - heading "隐私优先" [level=3] [ref=e106]
+              - paragraph [ref=e107]: 浏览器内运行，数据完全由你掌控。
+          - generic [ref=e112]:
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - img [ref=e116]
+                - generic [ref=e119]: 找到 3 条匹配记录。选择哪一条？
+              - generic [ref=e120]:
+                - generic [ref=e121]: 第二条
+                - img [ref=e123]
+              - generic [ref=e128]:
+                - generic [ref=e129]: ✓
+                - generic [ref=e130]: 已选择并提交！
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - img [ref=e133]
+                - heading "人机协同" [level=3] [ref=e135]
+              - paragraph [ref=e136]: 内置协作面板，AI 操作前先确认——不是盲目自动化。
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - generic [ref=e143]: OpenAI
+              - generic [ref=e144]: Claude
+              - generic [ref=e145]: Qwen
+              - generic [ref=e146]: Gemini
+              - generic [ref=e147]: DeepSeek
+              - generic [ref=e148]: Grok
+              - generic [ref=e149]: Ollama
+              - generic [ref=e150]: Kimi
+              - generic [ref=e151]: GLM
+              - generic [ref=e152]: LLaMA
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - img [ref=e155]
+                - heading "兼容多种 LLM" [level=3] [ref=e158]
+              - paragraph [ref=e159]: OpenAI、Claude、DeepSeek、Qwen 等，或通过 Ollama 完全离线。
+      - region [ref=e160]:
+        - generic [ref=e161]:
+          - generic [ref=e165]:
+            - img
+            - img
+            - img
+            - img
+            - img
+            - img
+            - img
+            - img
+            - img
+            - img
+            - strong [ref=e166]: 应用场景
+          - generic [ref=e167]:
+            - generic [ref=e169]:
+              - generic [ref=e171]:
+                - generic [ref=e172]: "import { PageAgent } from 'page-agent'"
+                - generic [ref=e173]: "const copilot = new PageAgent({"
+                - generic [ref=e174]: "model: 'gpt-5.1',"
+                - generic [ref=e175]: "apiKey: process.env.KEY,"
+                - generic [ref=e176]: "})"
+              - generic [ref=e177]:
+                - generic [ref=e178]:
+                  - img [ref=e179]
+                  - heading "SaaS AI 副驾驶" [level=3] [ref=e182]
+                - paragraph [ref=e183]: 几小时内为你的产品加上 AI 副驾驶，不需要重写后端。
+            - generic [ref=e185]:
+              - generic [ref=e187]:
+                - generic [ref=e188]:
+                  - generic [ref=e189]: 🪄
+                  - generic [ref=e190]: "\"填写上周五出差的报销单\""
+                - generic [ref=e191]:
+                  - generic [ref=e192]: 姓名
+                  - generic [ref=e193]: John Smith
+                  - generic [ref=e194]: ✓
+                - generic [ref=e195]:
+                  - generic [ref=e196]: 金额
+                  - generic [ref=e197]: $342.50
+                  - generic [ref=e198]: ✓
+                - generic [ref=e199]:
+                  - generic [ref=e200]: 类目
+                  - generic [ref=e201]: Travel
+                  - generic [ref=e202]: ✓
+              - generic [ref=e203]:
+                - generic [ref=e204]:
+                  - img [ref=e205]
+                  - heading "智能表单填写" [level=3] [ref=e207]
+                - paragraph [ref=e208]: 把 20 次点击变成一句话。ERP、CRM、管理后台的最佳拍档。
+            - generic [ref=e210]:
+              - generic [ref=e212]:
+                - generic [ref=e213]:
+                  - generic [ref=e214]: 🎤
+                  - generic [ref=e215]: "\"点击提交按钮\""
+                - generic [ref=e221]: AI 正在执行...
+                - generic [ref=e222]:
+                  - generic [ref=e223]: ✓
+                  - text: 按钮已点击
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - img [ref=e226]
+                  - heading "无障碍增强" [level=3] [ref=e231]
+                - paragraph [ref=e232]: 用自然语言让任何网页无障碍。语音指令、屏幕阅读器，零门槛。
+      - region "One More Thing" [ref=e233]:
+        - generic [ref=e234]:
+          - generic [ref=e235]:
+            - heading "One More Thing" [level=2] [ref=e236]
+            - paragraph [ref=e237]: 想要多页面控制？试试可选的浏览器扩展。
+            - paragraph [ref=e238]: "* PageAgent.js 本身无需任何扩展即可工作，扩展是额外的能力增强。"
+          - generic [ref=e239]:
+            - link "Chrome Web Store 从 Chrome 应用商店安装" [ref=e240] [cursor=pointer]:
+              - /url: https://chromewebstore.google.com/detail/page-agent-ext/akldabonmimlicnjlflnapfeklbfemhj
+              - img "Chrome Web Store" [ref=e241]
+              - generic [ref=e242]: 从 Chrome 应用商店安装
+              - img [ref=e243]
+            - link "查看文档" [ref=e247] [cursor=pointer]:
+              - /url: /page-agent/docs/features/chrome-extension
+              - img [ref=e248]
+              - generic [ref=e250]: 查看文档
+          - generic [ref=e251]:
+            - generic [ref=e255]:
+              - heading "多页面任务" [level=3] [ref=e256]
+              - paragraph [ref=e257]: 跨多个页面和标签页连续执行任务，不再受限于单页上下文
+            - generic [ref=e261]:
+              - heading "页面内发起控制" [level=3] [ref=e262]
+              - paragraph [ref=e263]: 在页面 JS 中发起任务，驱动整个浏览器完成跨标签操作
+            - generic [ref=e267]:
+              - heading "外部发起任务" [level=3] [ref=e268]
+              - paragraph [ref=e269]: 页面 JS、本地 Agent 或云端 Agent 均可通过扩展发起任务
+    - contentinfo [ref=e270]:
+      - generic [ref=e272]:
+        - paragraph [ref=e273]: © 2026 page-agent. All rights reserved.
+        - generic [ref=e274]:
+          - link "使用条款与隐私" [ref=e275] [cursor=pointer]:
+            - /url: https://github.com/alibaba/page-agent/blob/main/docs/terms-and-privacy.md
+          - link "X (Twitter)" [ref=e276] [cursor=pointer]:
+            - /url: https://x.com/simonluvramen
+            - img [ref=e277]
+          - link "访问 GitHub 仓库" [ref=e279] [cursor=pointer]:
+            - /url: https://github.com/alibaba/page-agent
+            - img [ref=e280]
+  - generic [ref=e285] [cursor=pointer]:
+    - generic [ref=e288]: 正在思考...
+    - generic [ref=e289]:
+      - button "▼" [ref=e290]
+      - button "■" [ref=e291]
+  - generic:
+    - generic: "0"
+    - generic: "1"
+    - generic: "2"
+    - generic: "3"
+    - generic: "4"
+    - generic: "5"
+    - generic: "6"
+    - generic: "7"
+    - generic: "8"
+    - generic: "9"
+    - generic: "10"
+    - generic: "11"
+    - generic: "12"
+    - generic: "13"
+    - generic: "14"

@@ -1,0 +1,94 @@
+# =========================================================
+# Dependencies
+# =========================================================
+node_modules
+.pnp
+.pnp.js
+
+# =========================================================
+# Build outputs
+# =========================================================
+dist
+dist-ssr
+# /lib
+.output
+.wxt
+
+# =========================================================
+# Monorepo - all packages
+# =========================================================
+packages/*/node_modules
+packages/*/dist
+packages/*/.turbo
+packages/*/.cache
+
+# =========================================================
+# Environment files (sensitive data)
+# =========================================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# =========================================================
+# Logs
+# =========================================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================================================
+# Editor directories and files
+# =========================================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.qoder
+
+# =========================================================
+# Testing & temporary files
+# =========================================================
+coverage
+*.tsbuildinfo
+*.local
+.tmp
+.temp
+
+# =========================================================
+# Playwright / MCP
+# =========================================================
+test-results/
+playwright-report/
+playwright/.cache
+/tmp/playwright-mcp-output/
+
+# =========================================================
+# AI tools
+# =========================================================
+.agent
+.claude
+.cursor
+.gemini
+CLAUDE.md
+
+# =========================================================
+# OS generated files
+# =========================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
